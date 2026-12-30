@@ -170,7 +170,7 @@ var providers = []provider{
 		Env: []string{"CEREBRAS_API_KEY"}, Hosts: []string{`api\.cerebras\.ai`}, Calls: []string{`\bChatCerebras\(`}},
 	{ID: "sambanova", Name: "SambaNova Cloud", Kind: "llm", NPM: []string{"sambanova-ai-provider", "sambanova"}, Py: []string{"sambanova", "langchain_sambanova"}, Env: []string{"SAMBANOVA_API_KEY"},
 		Hosts: []string{`api\.sambanova\.ai`}, Calls: []string{`\bChatSambaNova\w*\(`}},
-	{ID: "deepinfra", Name: "DeepInfra", Kind: "llm", Py: []string{"llama_index.embeddings.deepinfra"}, NPM: []string{"@ai-sdk/deepinfra"}, Env: []string{"DEEPINFRA_API_KEY", "DEEPINFRA_API_TOKEN"},
+	{ID: "deepinfra", Name: "DeepInfra", Kind: "llm", Py: []string{"llama_index.embeddings.deepinfra"}, NPM: []string{"@ai-sdk/deepinfra", "deepinfra"}, Env: []string{"DEEPINFRA_API_KEY", "DEEPINFRA_API_TOKEN"},
 		Hosts: []string{`api\.deepinfra\.com`}, Calls: []string{`\bChatDeepInfra\(`}},
 	{ID: "novita", Name: "Novita AI", Kind: "llm", Calls: []string{`\bChatNovitaAI\(`}, Env: []string{"NOVITA_API_KEY"}, Hosts: []string{`api\.novita\.ai`}},
 	{ID: "hyperbolic", Name: "Hyperbolic", Kind: "llm", Env: []string{"HYPERBOLIC_API_KEY"}, Hosts: []string{`api\.hyperbolic\.(?:xyz|ai)`}},
