@@ -373,6 +373,7 @@ var providers = []provider{
 		Hosts: []string{`rekognition\.(?:x0tmpl|([a-z]{2}(?:-[a-z]+)+-\d))\.amazonaws\.com`}, Calls: []string{`\bclient\(\s*(?:service_name\s*=\s*)?["']rekognition["']`}},
 	{ID: "roboflow", Name: "Roboflow", Kind: "llm", Py: []string{"roboflow"}, NPM: []string{"@roboflow/inference-sdk", "roboflow"}, // Python's inference_sdk also talks to a server you host: its api_url decides
 		Env: []string{"ROBOFLOW_API_KEY"}, Hosts: []string{`(?:api|serverless|detect|outline|classify)\.roboflow\.com`}, Calls: []string{`\bRoboflow\(`}},
+	{ID: "google-tts", Name: "Google Cloud Text-to-Speech", Kind: "llm", Py: []string{"google.cloud.texttospeech", "google.cloud.texttospeech_v1", "google.cloud.texttospeech_v1beta1"}, Pip: []string{"google-cloud-texttospeech"}, NPM: []string{"@google-cloud/text-to-speech"}, Hosts: []string{`texttospeech\.googleapis\.com`}, Calls: []string{`\bTextToSpeechClient\(`}},
 	{ID: "google-speech", Name: "Google Cloud Speech-to-Text", Kind: "llm",
 		Py: []string{"google.cloud.speech"}, Pip: []string{"google-cloud-speech"}, NPM: []string{"@google-cloud/speech"},
 		Hosts: []string{`speech\.googleapis\.com`}, Calls: []string{`\bSpeechClient\(`}},
