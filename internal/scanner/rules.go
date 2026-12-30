@@ -198,6 +198,7 @@ var providers = []provider{
 		Calls: []string{`\bcreateTypeSafeAi\(`}},
 	// Speech, document parsing and agent memory services: they receive audio,
 	// documents or conversations.
+	{ID: "speechmatics", Name: "Speechmatics", Kind: "llm", Py: []string{"speechmatics"}, Pip: []string{"speechmatics-batch", "speechmatics-rt"}, Env: []string{"SPEECHMATICS_API_KEY"}, Hosts: []string{`asr\.api\.speechmatics\.com`}},
 	{ID: "assemblyai", Name: "AssemblyAI", Kind: "llm", Calls: []string{`\bAssemblyAIAudioTranscriptLoader\(`, `\bAudioTranscriptLoader\(`}, Go: []string{"github.com/AssemblyAI/assemblyai-go-sdk"}, Py: []string{"assemblyai", "assemblyai_haystack", "llama_index.readers.assemblyai"}, NPM: []string{"assemblyai", "@ai-sdk/assemblyai"}, Env: []string{"ASSEMBLYAI_API_KEY"},
 		Hosts: []string{`api\.(?:(eu)\.)?assemblyai\.com`, `(?:llmgw|tts)\.(us|eu)\.assemblyai\.com`}},
 	{ID: "deepgram", Name: "Deepgram", Kind: "llm", Go: []string{"github.com/deepgram/deepgram-go-sdk"}, Py: []string{"deepgram"}, Pip: []string{"deepgram-sdk"}, NPM: []string{"@deepgram/sdk", "@ai-sdk/deepgram"},
