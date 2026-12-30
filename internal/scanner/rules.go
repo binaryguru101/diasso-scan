@@ -108,6 +108,7 @@ var providers = []provider{
 		Go:    []string{"github.com/oracle/oci-go-sdk/v65/generativeaiinference"},
 		Hosts: []string{`inference\.generativeai\.([a-z]{2}-[a-z]+-\d)\.oci\.oraclecloud\.com`},
 		Calls: []string{`\bChatOCIGenAI\(`, `\bOCIGenAI(?:Embeddings)?\(`, `\b(?:Async)?GenerativeAiInferenceClient(?:\(|\.builder\()`}},
+	{ID: "azure-translator", Name: "Azure Translator", Kind: "llm", Py: []string{"azure.ai.translation.text"}, NPM: []string{"@azure-rest/ai-translation-text"}, Hosts: []string{`api\.cognitive\.microsofttranslator\.com`}},
 	{ID: "cohere", Name: "Cohere", Kind: "llm",
 		Py: []string{"cohere", "langchain_cohere", "llama_index.postprocessor.cohere_rerank"}, NPM: []string{"cohere-ai", "@langchain/cohere", "@ai-sdk/cohere"},
 		Go: []string{"github.com/cohere-ai/cohere-go"}, Env: []string{"COHERE_API_KEY", "CO_API_KEY"},
