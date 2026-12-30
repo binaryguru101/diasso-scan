@@ -32,6 +32,7 @@ This table is generated from the rule table in `internal/scanner/rules.go`, and 
 | Baidu Qianfan / ERNIE | Model, speech and document APIs |
 | Baseten | Model, speech and document APIs |
 | Black Forest Labs (FLUX API) | Model, speech and document APIs |
+| Browser Use Cloud | Model, speech and document APIs |
 | BytePlus ModelArk | Model, speech and document APIs |
 | Cartesia | Model, speech and document APIs |
 | Cerebras | Model, speech and document APIs |
