@@ -120,6 +120,7 @@ This table is generated from the rule table in `internal/scanner/rules.go`, and 
 | Speechmatics | Model, speech and document APIs |
 | Stability AI | Model, speech and document APIs |
 | StepFun | Model, speech and document APIs |
+| Supermemory | Model, speech and document APIs |
 | Tencent Hunyuan | Model, speech and document APIs |
 | Tetrate Agent Router Service (gateway) | Model, speech and document APIs |
 | Tinfoil | Model, speech and document APIs |
