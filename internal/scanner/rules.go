@@ -115,6 +115,7 @@ var providers = []provider{
 		Go:    []string{"github.com/oracle/oci-go-sdk/v65/generativeaiinference"},
 		Hosts: []string{`inference\.generativeai\.([a-z]{2}-[a-z]+-\d)\.oci\.oraclecloud\.com`},
 		Calls: []string{`\bChatOCIGenAI\(`, `\bOCIGenAI(?:Embeddings)?\(`, `\b(?:Async)?GenerativeAiInferenceClient(?:\(|\.builder\()`}},
+	{ID: "transcribe", Name: "Amazon Transcribe", Kind: "llm", NPM: []string{"@aws-sdk/client-transcribe", "@aws-sdk/client-transcribe-streaming"}, Calls: []string{`\bclient\(\s*(?:service_name\s*=\s*)?["']transcribe["']`}},
 	{ID: "cohere", Name: "Cohere", Kind: "llm",
 		Py: []string{"cohere", "langchain_cohere", "llama_index.postprocessor.cohere_rerank"}, NPM: []string{"cohere-ai", "@langchain/cohere", "@ai-sdk/cohere"},
 		Go: []string{"github.com/cohere-ai/cohere-go"}, Env: []string{"COHERE_API_KEY", "CO_API_KEY"},

@@ -16,6 +16,7 @@ This table is generated from the rule table in `internal/scanner/rules.go`, and 
 | Amazon Rekognition | Model, speech and document APIs |
 | Amazon SageMaker AI endpoints | Model, speech and document APIs |
 | Amazon Textract | Model, speech and document APIs |
+| Amazon Transcribe | Model, speech and document APIs |
 | Anspire (search API / LLM gateway) | Model, speech and document APIs |
 | Anthropic | Model, speech and document APIs |
 | API2D (OpenAI reseller) | Model, speech and document APIs |
