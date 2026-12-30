@@ -130,8 +130,8 @@ var providers = []provider{
 		// @ai-sdk/gateway in the same file (sdkNames): "gateway" is a common name.
 		NPM: []string{"@ai-sdk/gateway"}, Go: []string{"charm.land/fantasy/providers/vercel"}, Env: []string{"AI_GATEWAY_API_KEY"}, Hosts: []string{`ai-gateway\.vercel\.sh`},
 		Note: "Gateway: forwards prompts to the upstream model vendor it routes to."},
-	{ID: "openrouter", Name: "OpenRouter", Kind: "llm", Py: []string{"langchain_openrouter"},
-		NPM: []string{"@openrouter/ai-sdk-provider", "@langchain/openrouter"}, Go: []string{"charm.land/fantasy/providers/openrouter"}, Env: []string{"OPENROUTER_API_KEY"}, Hosts: []string{`openrouter\.ai`},
+	{ID: "openrouter", Name: "OpenRouter", Kind: "llm", Py: []string{"langchain_openrouter", "openrouter"},
+		NPM: []string{"@openrouter/ai-sdk-provider", "@langchain/openrouter", "@openrouter/sdk"}, Go: []string{"charm.land/fantasy/providers/openrouter", "github.com/OpenRouterTeam/go-sdk"}, Env: []string{"OPENROUTER_API_KEY"}, Hosts: []string{`openrouter\.ai`},
 		Note: "Gateway: forwards prompts to the upstream model vendor it routes to."},
 	{ID: "portkey", Name: "Portkey", Kind: "llm", Py: []string{"portkey_ai"}, Pip: []string{"portkey-ai"}, NPM: []string{"portkey-ai", "@portkey-ai/vercel-provider"},
 		Env: []string{"PORTKEY_API_KEY"}, Hosts: []string{`api\.portkey\.ai`}, Calls: []string{`\b(?:Async)?Portkey\(`},
